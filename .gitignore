@@ -1,0 +1,20 @@
+# Competition data: never on GitHub (any folder named data/, at any depth)
+data/
+*.zip
+
+# Python environments (one per competition, rebuilt with `uv sync`)
+.venv/
+__pycache__/
+
+# Secrets
+.env
+
+# Jupyter autosaves
+.ipynb_checkpoints/
+
+# Kaggle CLI token lives in ~/.kaggle, outside the repo; this catches a copy dropped here by mistake
+kaggle.json
+access_token
+
+# VS Code workspace (points to ../ds-development-plan, which only this laptop has): uncomment to ignore
+kaggle.code-workspace
