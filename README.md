@@ -4,7 +4,7 @@ My Kaggle competition work. Each competition has its own folder under `competiti
 
 | Competition | Folder | Type | Result |
 | --- | --- | --- | --- |
-| [Novartis - Breast Cancer Progression Prediction](https://www.kaggle.com/competitions/novartis-breastcancer) | [novartis-breastcancer](competitions/novartis-breastcancer/) | Survival ranking, tabular (code competition) | In progress, ends 18 March 2027 |
+| [Novartis - Breast Cancer Progression Prediction](https://www.kaggle.com/competitions/novartis-breastcancer) | Code to be published in April 2027 | Survival ranking, tabular (code competition) | In progress, ends 18 March 2027 |
 | [Binary Classification with a Bank Churn Dataset (Playground S4E1)](https://www.kaggle.com/competitions/playground-series-s4e1) | [ps4e1-bank-churn](competitions/ps4e1-bank-churn/) | Binary classification, tabular | Bronze notebook medal |
 | [Spaceship Titanic](https://www.kaggle.com/competitions/spaceship-titanic) | [spaceship-titanic](competitions/spaceship-titanic/) | Binary classification, tabular (training) | |
 
